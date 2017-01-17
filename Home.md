@@ -4,8 +4,6 @@ Select any of the links below to see my work samples.
 
 [Software Update Example](https://github.com/DocAdam/docsamples/wiki/Software-Update-Example)
 
-Release Notes
-
 [Customer Communication](https://github.com/DocAdam/docsamples/wiki/Customer-Communication-Example)
 
 Marketing Material
@@ -18,3 +16,4 @@ Training Guide
 
 Standard Operating Procedures
 
+Release Notes
