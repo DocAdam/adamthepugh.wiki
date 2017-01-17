@@ -2,18 +2,18 @@
 
 Select any of the links below to see my work samples.
 
-[Software Update Example](https://github.com/DocAdam/docsamples/wiki/Software-Update-Example)
+* [Software Update Example](https://github.com/DocAdam/docsamples/wiki/Software-Update-Example)
 
-[Customer Communication](https://github.com/DocAdam/docsamples/wiki/Customer-Communication-Example)
+* [Customer Communication](https://github.com/DocAdam/docsamples/wiki/Customer-Communication-Example)
 
-Marketing Material
+* Marketing Material
 
-End-User Documentation
+* End-User Documentation
 
-Tutorial
+* Tutorial
 
-Training Guide
+* Training Guide
 
-Standard Operating Procedures
+* Standard Operating Procedures
 
 Release Notes
