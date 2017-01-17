@@ -3,6 +3,8 @@
 
 Release Notes
 
+Customer Communication
+
 Marketing Material
 
 End-User Documentation
