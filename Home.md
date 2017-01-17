@@ -16,4 +16,4 @@ Select any of the links below to see my work samples.
 
 * Standard Operating Procedures
 
-Release Notes
+* Release Notes*
