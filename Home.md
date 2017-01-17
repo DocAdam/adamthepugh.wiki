@@ -7,7 +7,7 @@ Select any of the links below to see my work samples.
 * Marketing Material
 * [Procedural Task](https://github.com/DocAdam/docsamples/wiki/Backlog-Task) 
 * Release Notes
-* [Software Update Example](https://github.com/DocAdam/docsamples/wiki/Software-Update-Example)
+* [Software Update](https://github.com/DocAdam/docsamples/wiki/Software-Update-Example)
 * Standard Operating Procedures
 * Training Guide
 
