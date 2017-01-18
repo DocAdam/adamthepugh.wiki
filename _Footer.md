@@ -1,1 +1,1 @@
-Once you are finished perusing, I recommend reading a book.
+All writing samples have been altered to protect the intellectual property of the systems described.
