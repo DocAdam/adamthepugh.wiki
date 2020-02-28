@@ -1,3 +1,6 @@
+# Adam Pugh
+### Writer, Manager, Entrepreneur
+
 Thank you for reviewing my writing samples. These are taken from publications that I created during my professional writing career. Original names and menus are obscured.
 
 Select any of the links below for further reading:
